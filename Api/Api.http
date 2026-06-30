@@ -1,0 +1,8 @@
+@Api_HostAddress = http://localhost:5051
+
+GET {{Api_HostAddress}}/api/usuarios
+Accept: application/json
+
+###
+GET {{Api_HostAddress}}/api/usuarios/?pageNumber=1&pageSize=2
+Accept: application/json
